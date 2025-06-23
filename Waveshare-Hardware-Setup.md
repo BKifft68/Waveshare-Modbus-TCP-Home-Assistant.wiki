@@ -1,6 +1,6 @@
 _**🖥️ Setup in VirCom Schritt für Schritt**_
 
-Requirements: Verkabeltes Waveshare TCP Gerät, VirCom Software (https://files.waveshare.com/upload/4/42/VirCom_en.rar)
+_**Requirements:**_ Verkabeltes Waveshare TCP Gerät, VirCom Software (https://files.waveshare.com/upload/4/42/VirCom_en.rar)
 
 Im folgenden Screenshot siehst du die wichtigen Felder, die für den Betrieb des Waveshare PoE ETH 16CH Modbus TCP Relaismoduls angepasst werden müssen. 
 
