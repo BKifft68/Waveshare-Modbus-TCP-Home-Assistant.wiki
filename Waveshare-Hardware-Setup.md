@@ -17,6 +17,8 @@ IP Address / Subnet Mask / Gateway: ➤ Trage gültige Werte aus deinem Netzwerk
 
 Multi-TCP Connection: ➤ Aktiviere diese Option, damit mehrere Clients (z. B. Home Assistant + Diagnose-Tools) gleichzeitig auf das Gerät zugreifen können.
 
+Dest-IP: ➤ Stelle sicher, dass die dest.ip in der VirCom-Konfiguration auf die IP-Adresse deines Home Assistant Geräts gesetzt ist – nur so kann die Kommunikation korrekt erfolgen.
+
 Modify Setting + Restart Dev: ➤ Klicke auf „Modify Setting“, um die Änderungen zu speichern, und danach auf „Restart Dev“, um das Gerät neu zu starten.
 
 
