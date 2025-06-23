@@ -11,6 +11,8 @@ Work Mode: ➤ TCP Server auswählen – nur so kann Home Assistant dein Gerät 
 
 Local Port: ➤ Setze auf 502 – das ist der offizielle Standardport für Modbus TCP-Kommunikation.
 
+Transfer Protocol: ➤ Stelle sicher, dass hier Modbus_TCP Protocol eingestellt ist – andernfalls kann Home Assistant nicht mit dem Gerät kommunizieren.
+
 IP Mode: ➤ Wähle Static, um eine feste IP-Adresse zu vergeben (empfohlen für stabile Verbindungen).
 
 IP Address / Subnet Mask / Gateway: ➤ Trage gültige Werte aus deinem Netzwerk ein, z. B. 192.168.0.160, 255.255.255.0, 192.168.0.1.
@@ -30,8 +32,7 @@ Modify Setting + Restart Dev: ➤ Klicke auf „Modify Setting“, um die Änder
 _**📘 Part 2: Erweiterte Einstellungen (Advanced Settings)**_
 >
 
-
-Transfer Protocol: ➤ Stelle sicher, dass hier Modbus_TCP Protocol eingestellt ist – andernfalls kann Home Assistant nicht mit dem Gerät kommunizieren.
+Modbuds-Gateway-Type: ➤ Stelle sicher, dass der Modbus-Gateway-Type in VirCom auf Simple Modbus TCP to RTU gesetzt ist – nur so ist die Kommunikation mit dem Gerät zuverlässig möglich.
 
 Timeout / Heartbeat / Connect Retry (optional): ➤ Diese Werte können zur Optimierung verwendet werden – für den Basisbetrieb sind sie aber nicht zwingend erforderlich.
 
